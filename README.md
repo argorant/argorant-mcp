@@ -6,7 +6,7 @@ Find leads, check every email, write and send campaigns, sort replies, from the 
 
 Argorant fills your sales pipeline from the chat. Describe who you sell to, and Argorant finds the companies and people that fit among over 600 million business contacts, gets their work emails, runs campaigns from your own mailboxes and brings every reply back into the conversation.
 
-Prices are shown first. Nothing is bought, sent, cancelled or deleted without your yes.
+Nothing is bought, sent, cancelled or deleted without your yes.
 
 This repository holds the Argorant connector (a hosted remote MCP server at `https://mcp.argorant.com/mcp`) and the Argorant plugin for Claude. There is nothing to install and no API key to paste. You sign in with your Argorant account, and new accounts start with a free trial at https://argorant.com.
 

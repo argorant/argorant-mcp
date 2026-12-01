@@ -86,6 +86,10 @@ Update with `gemini extensions update argorant` and remove with `gemini extensio
 
 Read more in the privacy policy at https://argorant.com/privacy and the terms at https://argorant.com/terms.
 
+## Where the contact data comes from
+
+Argorant returns business contact details of people at companies, such as names, job titles, work emails and work phone numbers. This data comes from licensed commercial datasets, publicly available sources such as company websites, business directories and public professional profiles, and our own verification. We hold it on the basis of legitimate interests in business-to-business communication using professional contact details. Anyone listed can ask to be removed at https://argorant.com/privacy/opt-out or privacy@argorant.com, no account needed; removals are suppressed permanently. The full privacy policy is at https://argorant.com/privacy.
+
 ## Documentation
 
 - Getting started with AI assistants at https://docs.argorant.com/docs/agents

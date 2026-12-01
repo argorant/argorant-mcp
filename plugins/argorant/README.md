@@ -70,6 +70,10 @@ In Claude Code and Cowork, six commands start the main flows directly.
 - Claude never asks for passwords or card details. Mailboxes connect through Argorant's own form and purchases are paid on Argorant's own payment page.
 - Searching, counting, previewing and saving lists are free.
 
+## Where the contact data comes from
+
+Argorant returns business contact details of people at companies, such as names, job titles, work emails and work phone numbers. This data comes from licensed commercial datasets, publicly available sources such as company websites, business directories and public professional profiles, and our own verification. We hold it on the basis of legitimate interests in business-to-business communication using professional contact details. Anyone listed can ask to be removed at https://argorant.com/privacy/opt-out or privacy@argorant.com, no account needed; removals are suppressed permanently. The full privacy policy is at https://argorant.com/privacy.
+
 ## Data
 
 The plugin itself contains only instructions and stores nothing. It talks to one service, the Argorant connector at https://mcp.argorant.com/mcp, which you sign in to with OAuth. What you ask for in the chat, such as search filters, campaign text, reply answers and contact rows you provide, is sent to your Argorant account to do the work. Argorant's handling of that data is described in its privacy policy at https://argorant.com/privacy and its terms at https://argorant.com/terms.

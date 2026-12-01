@@ -11,7 +11,7 @@
     {
       "name": "argorant",
       "source": "./plugins/argorant",
-      "description": "Run your entire B2B outreach inside Claude with Argorant."
+      "description": "Run your entire B2B outreach inside Claude with Argorant. Contact data comes from licensed commercial datasets, public sources such as company websites, business directories and professional profiles, and our own verification, held on legitimate interests in business-to-business communication. Anyone listed can opt out at https://argorant.com/privacy/opt-out, no account needed."
     }
   ]
 }

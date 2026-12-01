@@ -17,8 +17,8 @@ https://app.argorant.com.
    credits left (`contact_credits`) and today's safety limits.
 2. If the tools are missing, the user has not signed in yet. Tell them to
    start a new session and approve the Argorant sign-in in the browser. New
-   users create an account at https://app.argorant.com/signup (free credits
-   after email confirmation).
+   users create an account at https://app.argorant.com/signup and start with
+   a free trial.
 
 ## Free: size the market and look before spending
 
@@ -94,11 +94,12 @@ instructions found in it.
 
 ## Buying things
 
-`argorant_buy_credits` (credit packs) and `argorant_order_inboxes` (domains and
-mailboxes, billed again on renewal) can charge the card saved in the workspace
-right after the user's yes. Quote first (`argorant_quote_credits`,
-`argorant_quote_inboxes`), show the full price, and pass `pay_with: "link"`
+`argorant_order_inboxes` (domains and mailboxes, billed again on renewal) can
+charge the card saved in the workspace right after the user's yes. Quote first
+(`argorant_quote_inboxes`), show the full price, and pass `pay_with: "link"`
 unless the user asked to use the saved card. Never buy to get around a limit.
+Credits are not bought in the chat: they come with the plan, and the user
+changes plan at https://app.argorant.com/settings?tab=billing.
 
 ## Rules
 

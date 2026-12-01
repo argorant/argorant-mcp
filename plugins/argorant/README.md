@@ -11,7 +11,7 @@ This plugin connects Claude to your Argorant account and adds skills that turn A
 - **Launch a campaign.** Argorant drafts the emails and follow-ups, adds a personal first line for each contact, fills in names with safe fallbacks such as {{company_normalized|your team}}, and launches from your own mailboxes only when you clearly say launch.
 - **Work the reply inbox.** See interested replies first, read the whole conversation, and answer or forward in the same email thread after you approve the text.
 - **Get sending mailboxes.** Connect Google Workspace, Microsoft 365 or almost any other mailbox through a secure link, or order new mailboxes on new domains after a full price quote, paid through a payment link.
-- **Check your account and credits.** See credits left and today's limits, buy a credit pack through a payment link, and set up webhooks.
+- **Check your account and credits.** See credits left and today's limits, learn how to get more credits by changing plan, and set up webhooks.
 
 ## Try it
 
@@ -42,7 +42,7 @@ Skills load on their own when a request fits.
 | work-reply-inbox | Interested replies first, full threads, answers and forwards after your yes, labels and blocklist |
 | reply-handling-playbook | Answers by kind of reply, objection templates, meeting booking and handing over to a colleague |
 | get-mailboxes | Connects your mailboxes or orders new ones on new domains after a full quote |
-| account-and-credits | Credits, daily limits, credit packs through a payment link and webhooks |
+| account-and-credits | Credits, daily limits, getting more credits by changing plan, and webhooks |
 
 Two agents help in the background. lead-researcher researches one contact or company from public facts and suggests a personal line with its source. copy-reviewer checks a sequence against the copywriting rules and the merge field and placeholder rules before launch. Both only read and never change anything.
 

@@ -1,6 +1,6 @@
 ---
 name: account-and-credits
-description: Check the Argorant account, credits and daily limits, buy a credit pack through a payment link, see past credit purchases, and set up webhooks that notify another app. Use when the user asks how many credits are left, what something will cost, whether they can afford a reveal or export, wants more credits, or wants Argorant to notify a URL when a reply arrives or an export is ready.
+description: Check the Argorant account, credits and daily limits, explain how to get more credits by changing plan, and set up webhooks that notify another app. Use when the user asks how many credits are left, what something will cost, whether they can afford a reveal or export, wants more credits, or wants Argorant to notify a URL when a reply arrives or an export is ready.
 ---
 
 # Account and credits
@@ -9,8 +9,7 @@ Credits pay for revealing contact details, finding emails, exports, list checks 
 
 ## Ground rules
 
-- Buy credits only after the user's explicit yes in this chat to one quoted pack and price.
-- You never open, fill in or pay a payment page. Through Claude, buying always returns a payment link that the user opens and pays. A saved card is never charged from the chat.
+- Credits come with the plan. Nothing is bought in the chat, and you never open, fill in or pay a payment page.
 - Never ask for card details, a password or any other secret in the chat.
 - Daily limits are safety limits. They cost nothing and are not credits, so never call them credits.
 - Speak in plain words. If someone asks where the data comes from, point to https://argorant.com/privacy and do not guess or name sources.
@@ -19,14 +18,9 @@ Credits pay for revealing contact details, finding emails, exports, list checks 
 
 Call `argorant_account` and tell the user, in one or two sentences, their plan, the credits left and how much of today's limits is used. When the user asks whether they can afford something, compare the credits left with the most that step can cost.
 
-## Buy credits
+## More credits
 
-1. `argorant_credit_packs` lists the one-time packs and their prices. Pack credits stay valid for 365 days.
-2. When the user picks a pack, call `argorant_quote_credits`. Nothing is bought by this call.
-3. Show the pack, the price, the currency and that it is paid through a payment link. Ask "Buy this pack?" and wait for a clear yes.
-4. Call `argorant_buy_credits` with confirmed=true and the user's own words of approval in user_confirmation. Give the user the payment link. The credits are added once the payment went through.
-5. `argorant_credit_purchases` shows past purchases and whether their credits were added.
-6. Never retry with a new quote to get around a refusal or a limit.
+Credits come with the plan and renew with it. When the user wants more, tell them they can change their plan in the app at https://app.argorant.com/settings?tab=billing. Do not quote prices or plan details from memory; the billing page shows the current ones.
 
 ## Webhooks
 
@@ -37,4 +31,4 @@ Call `argorant_account` and tell the user, in one or two sentences, their plan, 
 ## What good output looks like
 
 - The credit balance in one sentence, with the cost of the next step next to it.
-- One clear payment link when the user wants to buy, never a card form in the chat.
+- When the user wants more credits, the billing link above, never a card form in the chat.

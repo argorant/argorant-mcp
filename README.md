@@ -80,7 +80,7 @@ Update with `gemini extensions update argorant` and remove with `gemini extensio
 
 - You sign in with OAuth, and Argorant only acts inside your own account.
 - Searching, counting, previewing and saving lists are free and show no contact details. Contact details appear only when you choose to reveal or export them, after the price is shown.
-- Sending email, buying credits or mailboxes, cancelling and deleting always wait for your explicit yes.
+- Sending email, buying mailboxes, cancelling and deleting always wait for your explicit yes.
 - Claude and ChatGPT never ask for passwords or card details. Mailboxes connect through Argorant's own form, and purchases are paid on Argorant's own payment page.
 - Daily safety limits protect every account. They cost nothing and reset each day.
 

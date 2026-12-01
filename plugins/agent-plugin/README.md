@@ -71,7 +71,7 @@ hermes mcp test argorant
 | Check emails you have | `argorant_quote_verification`, `argorant_start_verification` |
 | Campaigns | `argorant_create_campaign`, `argorant_set_campaign_emails`, `argorant_add_campaign_leads`, `argorant_set_campaign_senders`, `argorant_send_test_email`, `argorant_launch_campaign`, `argorant_campaign_analytics` |
 | Replies | `argorant_inbox`, `argorant_inbox_thread`, `argorant_inbox_classify`, `argorant_inbox_reply` |
-| Mailboxes and credits | `argorant_list_inboxes`, `argorant_quote_inboxes`, `argorant_order_inboxes`, `argorant_quote_credits`, `argorant_buy_credits` |
+| Mailboxes and account | `argorant_list_inboxes`, `argorant_quote_inboxes`, `argorant_order_inboxes`, `argorant_account` |
 
 The server has about 100 tools. The tool list comes from the hosted server at
 run time, so it can change without a new release of this plugin. Every tool
@@ -99,9 +99,9 @@ description links to its page in the [tool reference][tools].
   Settings, Integrations.
 - Some tools spend contact credits. `argorant_launch_campaign` and
   `argorant_inbox_reply` send real email from your connected mailboxes.
-  `argorant_buy_credits` and `argorant_order_inboxes` can charge the card saved
-  in your workspace after your yes; with `pay_with: "link"` they return a
-  payment link instead.
+  `argorant_order_inboxes` can charge the card saved in your workspace after
+  your yes; with `pay_with: "link"` it returns a payment link instead. Credits
+  come with your plan and are not bought through the server.
 - Results include text other people wrote (replies, job titles, company
   details). The server labels reply text, and the bundled skill treats it as
   data.

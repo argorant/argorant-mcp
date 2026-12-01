@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "argorant",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Argorant from your agent: find leads, check every email, write and send campaigns, sort replies. Connects to Argorant's hosted MCP server with your own Argorant account.",
   "author": {
     "name": "Argorant",

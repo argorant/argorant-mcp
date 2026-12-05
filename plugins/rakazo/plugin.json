@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "argorant",
   "version": "1.0.0",
-  "description": "Find leads, get their work emails, write and send campaigns and sort the replies with Argorant, right from your agent.",
+  "description": "Find leads, get their work emails, write and send campaigns and handle the replies in one inbox with Argorant, right from your agent.",
   "author": {
     "name": "Argorant",
     "email": "support@argorant.com",

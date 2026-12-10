@@ -1,31 +1,32 @@
 ---
 name: campaign-analytics-and-optimization
-description: Read Argorant campaign results, judge reply, positive and bounce rates, find what holds a campaign back (list, copy, offer or delivery) and change one thing at a time with A/B variants. Use when the user asks how a campaign is doing, why replies are low, what to change, which variant wins, whether to scale up, or wants a weekly review of their campaigns.
+description: Reads Argorant campaign results, finds the weak link (list, copy, offer or delivery), puts one fix live as an A/B version and scales what works. Use when the user asks how a campaign is doing, why replies are low, what to change, which version wins, whether to scale up, or wants a weekly review of their campaigns.
 ---
 
 # Campaign analytics and optimization
 
-Numbers only help when they lead to one clear change. This skill reads the results, says which part of the campaign is the weak link, and proposes one change with a way to measure it.
+Numbers matter when they lead to one change. Read the results, name the weak link with evidence, make the change and set up how to measure it.
 
-## Ground rules
+## How to work
 
-- Reading results changes nothing and costs nothing.
-- Changing copy, settings or lists needs the user's yes. Pausing, stopping or launching needs an explicit yes in this chat.
+- Reading results costs nothing and changes nothing.
+- When the user asked to improve a campaign, make the change. On a running campaign, add new copy as an A/B version next to the current text, so the current text keeps running and the test measures itself. When the user only asked how it is doing, end with the one change you would make and offer to put it in.
+- Launching, including a start after a pause, waits for the user's go.
+- Below about 200 contacted people the numbers are early. Give a direction, not a verdict.
 - Never ask for a password or any other secret in the chat.
-- Speak in plain words. If someone asks where the data comes from, point to https://argorant.com/privacy and do not guess or name sources.
-- Do not judge too early. Below about 200 contacted people, say the numbers are early and give a direction, not a verdict.
+- Do not guess or name where the data comes from. If the user asks, point them to the privacy page on our website.
 
 ## Step 1. Collect the numbers
 
-1. `argorant_list_campaigns` gives every campaign with status, people, sends and replies.
-2. `argorant_campaign_analytics` with campaign_id and days (30 by default) gives the day-by-day sends, replies, positive replies, bounces and unsubscribes, plus totals and the reply and bounce rates per person contacted.
+1. `argorant_list_campaigns` gives every campaign with status, people, emails sent, replies and reply_rate.
+2. `argorant_campaign_analytics` with campaign_id and days (30 by default) gives sends, replies, positive replies, bounces and unsubscribes per day, the totals and rates, and the results of every email version. reply_rate counts every reply, out of office and auto replies included. positive_share_of_replies is positive replies as a share of the people who replied.
 3. `argorant_get_campaign` shows the copy, the mailboxes and anything that blocks sending.
-4. `argorant_inbox` with campaign_id and folder=interested, replies or not_interested shows what people actually said. Read 10 to 20 replies, because their words explain the numbers.
-5. `argorant_list_campaign_leads` with status=held shows contacts waiting because a merge field has no value.
+4. `argorant_inbox` with campaign_id and folder=interested, replies or not_interested shows what people said. Read 10 to 20 replies, because their words explain the numbers.
+5. `argorant_list_campaign_leads` with status=held shows contacts waiting on a merge field without a value.
 
 ## Step 2. Read the numbers
 
-Rates are per person contacted. Use these rules of thumb for cold B2B email, and say they are rules of thumb.
+Rates are per person contacted. Rules of thumb for cold B2B email.
 
 | Measure | Healthy | Needs work | Act now |
 | --- | --- | --- | --- |
@@ -34,38 +35,40 @@ Rates are per person contacted. Use these rules of thumb for cold B2B email, and
 | Positive share of replies | above 30 percent | 15 to 30 percent | below 15 percent |
 | Unsubscribe rate | below 1 percent | 1 to 2 percent | above 2 percent |
 
+The reply rate includes out of office answers, so read the inbox before you call a campaign good.
+
 ## Step 3. Find the weak link
 
-| What you see | Likely weak link | First change |
+| What you see | Weak link | First change |
 | --- | --- | --- |
-| High bounces | The list | Add only valid addresses, check the user's own rows, see the deliverability-and-sending skill |
-| Few replies of any kind, low bounces | Delivery or the first email | Check mailbox health and limits, then rewrite email 1 with a sharper problem and a new subject |
-| Replies, but mostly "not interested" | The list or the offer | Tighten the filters to the buyers who did say yes, or change the angle |
+| High bounces | The list | Valid addresses only, check the user's own rows, see the deliverability-and-sending skill |
+| Few replies of any kind, low bounces | Delivery or email 1 | Check mailbox status and limits, then rewrite email 1 with a sharper problem and a new subject |
+| Replies, mostly "not interested" | The list or the offer | Tighten the filters toward the buyers who did say yes, or change the angle |
 | Many "wrong person" replies | The titles | Change title, title_match or seniority in the list |
-| Many "send more info" and few meetings | The ask | Make the ask smaller and more concrete |
-| Most replies come after email 2 or 3 | Email 1 is weak | Move the best angle to email 1 |
-| Many contacts held | Merge fields without fallbacks | Add fallbacks or remove the field |
+| Many "send more info", few meetings | The ask | Make the ask smaller and more concrete |
+| Most replies come after email 2 or 3 | Email 1 is weak | Move the best angle into email 1 |
+| Many contacts held | Merge fields without fallbacks | Add fallbacks or take the field out |
 
 Look at who replied positively. Their titles, company sizes and industries show where to aim the next list. `argorant_inbox_thread` opens each conversation.
 
 ## Step 4. Change one thing and measure
 
-- Change one thing at a time, so the result teaches something.
-- For copy, use A/B variants. Each email in `argorant_set_campaign_emails` can carry variants as {label, subject, body}, and contacts are spread evenly across them. The results per variant are on the campaign's page in the Argorant app.
-- Give each variant about 200 contacted people before you judge it. Call a winner only when the gap is clear, such as 4 percent against 2 percent, not 2.4 against 2.1.
-- Keep the winner as the main text and test the next idea against it.
-- For a list change, grow or build a new list with the advanced-list-building skill, and add only the new people.
+- One change at a time, so the result teaches something.
+- For copy, add variants to the email in `argorant_set_campaign_emails` as {label, subject, body}, up to 9 per email. Send the whole sequence in the call, read from `argorant_get_campaign` first. Each contact gets one version at random.
+- `argorant_campaign_analytics` shows every version's results. best marks the leader, and early marks versions under 200 sends, which are mostly chance. Call a winner only on a clear gap, such as 4 percent against 2 percent.
+- Keep the winner as the main text, drop the loser, and test the next idea against the winner.
+- For a list change, grow the list or build a new one with the advanced-list-building skill, and add only the new people.
 
 ## Step 5. Scale what works
 
-When reply rate and positive share are healthy over 300 or more people, scale in this order.
+When reply rate and positive share are healthy over 300 or more contacted people, scale in this order.
 
 1. Add the rest of the same search to the same list and to the campaign.
-2. Add mailboxes, keeping 5 emails per mailbox per day, with the get-mailboxes skill.
-3. Clone the winning copy for the next best segment from the define-icp-and-size-market skill.
+2. Add mailboxes at 5 emails per mailbox per day with the get-mailboxes skill, and raise daily_limit to match.
+3. Copy the winning campaign for the next best segment with `argorant_duplicate_campaign` and a new list from the define-icp-and-size-market skill.
 
-## What good output looks like
+## Output
 
 - One line per campaign with contacted, reply rate, positive replies and bounce rate.
-- The weak link named in one sentence with the evidence.
-- One proposed change, how it will be measured, and a yes question.
+- The weak link in one sentence with the evidence.
+- The change made, or the one change to make, and how it will be measured.

@@ -1,8 +1,8 @@
 {
   "name": "argorant",
   "displayName": "Argorant",
-  "version": "1.1.2",
-  "description": "Argorant fills your pipeline from Claude. It finds the buyers that fit, gets their work emails, runs campaigns from your own mailboxes and brings every reply back into the chat. Prices first, nothing bought or sent without your yes. Contact data comes from licensed commercial datasets, public sources such as company websites, business directories and professional profiles, and our own verification, held on legitimate interests in business-to-business communication. Anyone listed can opt out at https://argorant.com/privacy/opt-out, no account needed.",
+  "version": "1.1.3",
+  "description": "Argorant finds the B2B buyers that fit among 600M+ business contacts, gets their verified work emails, writes and runs cold email campaigns from your own mailboxes and works the replies, all from Claude. Contact data comes from licensed commercial datasets, public sources such as company websites, business directories and professional profiles, and our own verification, held on legitimate interests in business-to-business communication. Anyone listed can opt out through the privacy page on our website, no account needed.",
   "author": {
     "name": "Argorant",
     "email": "support@argorant.com",

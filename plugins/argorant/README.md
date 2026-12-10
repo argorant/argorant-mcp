@@ -2,14 +2,14 @@
 
 Run your entire B2B outreach inside Claude. Tell Claude who you sell to, and Argorant finds the companies and people that fit, gets their work emails, writes and launches the campaign from your own mailboxes, and brings the replies back into the chat.
 
-This plugin connects Claude to your Argorant account and adds skills that turn Argorant's tools into finished outcomes. Every step that spends credits, buys something or sends email shows the price or the text first and waits for your yes.
+This plugin connects Claude to your Argorant account and adds skills that turn Argorant's tools into finished outcomes. Claude uses your credits to get the job done and tells you what each step cost. Only launching a campaign, sending email and buying something wait for your go.
 
 ## What you can do
 
 - **Build a target list.** Count your market for free, preview example people with names hidden, leave roles, industries or countries out, and save the whole search as a private list.
 - **Get contact details.** Reveal work emails and, where available, phone numbers for the people you pick, find one person's email from their name and company website, find emails for a whole spreadsheet, export a CSV file, or check the addresses on a list you already have. You only pay for emails that work.
 - **Launch a campaign.** Argorant drafts the emails and follow-ups, adds a personal first line for each contact, fills in names with safe fallbacks such as {{company_normalized|your team}}, and launches from your own mailboxes only when you clearly say launch.
-- **Work the reply inbox.** See interested replies first, read the whole conversation, and answer or forward in the same email thread after you approve the text.
+- **Work the reply inbox.** See interested replies first with ready answers, and answer or forward in the same email thread on your go.
 - **Get sending mailboxes.** Connect Google Workspace, Microsoft 365 or almost any other mailbox through a secure link, or order new mailboxes on new domains after a full price quote, paid through a payment link.
 - **Check your account and credits.** See credits left and today's limits, learn how to get more credits by changing plan, and set up webhooks.
 
@@ -32,7 +32,7 @@ Skills load on their own when a request fits.
 | define-icp-and-size-market | Turns a website or a one-line offer into segment ideas, counts each for free and picks the best 2 or 3 |
 | build-target-list | Counts a market, previews people with names hidden and saves the search as a list |
 | advanced-list-building | Include and exclude on every filter, title matching, keyword scope, sells-to searches, saved searches, dedupe, valid-only lists and list size planning |
-| get-contacts | Reveals work emails and phones, finds emails for names, exports CSV files and checks your own lists, price first |
+| get-contacts | Reveals work emails and phones, finds emails for names, exports CSV files and checks your own lists, with the cost reported after each run |
 | cold-email-copywriting | Short peer-level emails and 3-step sequences, lowercase subjects, spintax, safe fallbacks, A/B variants and a review checklist |
 | personalization-at-scale | A personal line per contact from facts that were looked up, 5 examples first, fallback for the rest |
 | sequences-and-subsequences | Follow-up timing, same-thread follow-ups, stop on reply and keyword-triggered branches |
@@ -65,8 +65,8 @@ In Claude Code and Cowork, six commands start the main flows directly.
 
 ## Safety
 
-- Nothing is sent, bought, cancelled or deleted without your explicit yes in the chat.
-- Prices are shown before anything that spends credits or money.
+- Campaigns launch, and answers go out, only on your go in the chat. Mailbox orders wait for your go on the full quote.
+- Credits are spent to deliver what you ask for, sized to the task, and every run reports what it cost.
 - Claude never asks for passwords or card details. Mailboxes connect through Argorant's own form and purchases are paid on Argorant's own payment page.
 - Searching, counting, previewing and saving lists are free.
 

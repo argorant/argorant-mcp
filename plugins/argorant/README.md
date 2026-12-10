@@ -17,7 +17,7 @@ This plugin connects Claude to your Argorant account and adds skills that turn A
 
 - "How many heads of procurement work at manufacturers in Germany?"
 - "Find software companies that sell to restaurants and show me their founders."
-- "Find the work email of Jane Doe at acme.com."
+- "Find the work email of Jane Doe at Acme."
 - "Write a 3-email campaign for my list and personalize the first line for each person."
 - "Show me today's interested replies and help me answer them."
 - "Who should I sell to? Here is our website."
@@ -60,7 +60,7 @@ In Claude Code and Cowork, six commands start the main flows directly.
 ## Setup
 
 1. Add the plugin, then connect Argorant from the plugin's Connectors tab. On Claude Team and Enterprise, an owner adds the connector first.
-2. Sign in with your Argorant account and approve the permissions. New accounts start with a free trial at https://argorant.com.
+2. Sign in with your Argorant account and approve the permissions. New accounts start with a free trial on our website.
 3. To send campaigns, connect at least one mailbox or order new ones. The get-mailboxes skill walks you through it.
 
 ## Safety
@@ -72,14 +72,12 @@ In Claude Code and Cowork, six commands start the main flows directly.
 
 ## Where the contact data comes from
 
-Argorant returns business contact details of people at companies, such as names, job titles, work emails and work phone numbers. This data comes from licensed commercial datasets, publicly available sources such as company websites, business directories and public professional profiles, and our own verification. We hold it on the basis of legitimate interests in business-to-business communication using professional contact details. Anyone listed can ask to be removed at https://argorant.com/privacy/opt-out or privacy@argorant.com, no account needed; removals are suppressed permanently. The full privacy policy is at https://argorant.com/privacy.
+Argorant returns business contact details of people at companies, such as names, job titles, work emails and work phone numbers. This data comes from licensed commercial datasets, publicly available sources such as company websites, business directories and public professional profiles, and our own verification. We hold it on the basis of legitimate interests in business-to-business communication using professional contact details. Anyone listed can ask to be removed through the privacy page on our website, no account needed, and removals are suppressed permanently. The privacy policy linked in this plugin has the details.
 
 ## Data
 
-The plugin itself contains only instructions and stores nothing. It talks to one service, the Argorant connector at https://mcp.argorant.com/mcp, which you sign in to with OAuth. What you ask for in the chat, such as search filters, campaign text, reply answers and contact rows you provide, is sent to your Argorant account to do the work. Argorant's handling of that data is described in its privacy policy at https://argorant.com/privacy and its terms at https://argorant.com/terms.
+The plugin itself contains only instructions and stores nothing. It talks to one service, the Argorant connector, which you sign in to with OAuth. What you ask for in the chat, such as search filters, campaign text, reply answers and contact rows you provide, is sent to your Argorant account to do the work. Argorant's handling of that data is described in its privacy policy and terms, both linked in this plugin's details.
 
-## Links
+## More
 
-- Documentation at https://docs.argorant.com
-- Pricing at https://argorant.com/pricing
-- Support at support@argorant.com or https://argorant.com/contact
+- Documentation, pricing, privacy policy, terms and support are linked in this plugin's details.

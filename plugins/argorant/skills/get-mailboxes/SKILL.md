@@ -1,18 +1,18 @@
 ---
 name: get-mailboxes
-description: Gets the user sending mailboxes for their campaigns, by connecting the mailboxes they already have or by quoting and ordering new ones on new domains so their main domain stays safe. Use when the user has no sending mailbox, wants to connect their company mailboxes, wants more sending capacity, asks what new mailboxes cost, wants to order them or follow an order, or wants to pause, disconnect or cancel mailboxes or stop a domain renewal.
+description: Gets the user sending mailboxes for their campaigns, by quoting and ordering new ones on new domains so their main domain stays safe, or by pointing them to the Argorant app to connect the mailboxes they already have. Use when the user has no sending mailbox, wants to connect their company mailboxes, wants more sending capacity, asks what new mailboxes cost, wants to order them or follow an order, or wants to pause, disconnect or cancel mailboxes or stop a domain renewal.
 ---
 
 # Get sending mailboxes
 
-Campaigns send from mailboxes connected to Argorant. Connect what the user already has, or order new mailboxes on new domains, set up and ready to send, so the main company domain never carries the cold volume.
+Campaigns send from mailboxes connected to Argorant. The user connects what they already have in the Argorant app, or you order new mailboxes on new domains, set up and ready to send, so the main company domain never carries the cold volume.
 
 ## How to work
 
 - Pick the one path that fits the user's situation and walk them through it. Do not list every option.
-- An order is a purchase, so it waits for the user's go on the full quote. Everything else here (connecting, pausing, limits, tags) gets done when the user asks for it.
+- An order is a purchase, so it waits for the user's go on the full quote. Everything else here (pausing, limits, tags) gets done when the user asks for it.
 - You never open, fill in or pay a payment page. Give the user the payment link and let them pay.
-- Never ask for a mailbox password, an app password, card details or any other secret in the chat. Passwords go only into Argorant's own mailbox form. If the user pastes one anyway, do not repeat it or pass it to any tool, and tell them to change it.
+- Never ask for a password, card details or any other secret in the chat. If the user pastes one anyway, do not repeat it or pass it to any tool, and tell them to change it.
 - Do not guess or name where the data comes from. If the user asks, point them to the privacy page on our website.
 
 ## See what is connected
@@ -21,9 +21,7 @@ Campaigns send from mailboxes connected to Argorant. Connect what the user alrea
 
 ## Connect mailboxes the user already has
 
-- **Company mailboxes on the suite that `argorant_connect_google_workspace` covers.** Call it with admin_email and without emails. It returns a client ID and permissions that the admin pastes into the admin console's domain-wide access settings. Walk the user through that, then call it again to list the mailboxes, and once more with the addresses to connect, or an empty list for all of them. No passwords are involved.
-- **Company mailboxes on the other big office suite.** The user connects them on the Mailboxes page in Argorant, with a sign-in there.
-- **Any other email service**, from small business hosts to web hosts. Call `argorant_connect_smtp_mailbox` with the address. It returns a link to Argorant's mailbox form, where the user enters the password, and the mailbox is tested and connected. Mention that many services need an app password there. `argorant_test_smtp_mailbox` returns the same form to check a mailbox first.
+Mailboxes the user already has, on Google Workspace, Microsoft 365 or any other email service, are connected in the Argorant app at https://app.argorant.com, on the Mailboxes page. Give the user that link. Connecting is not done in the chat. Once connected, the mailboxes show up in `argorant_list_inboxes`.
 
 ## Order new mailboxes
 
@@ -47,4 +45,4 @@ Campaigns send from mailboxes connected to Argorant. Connect what the user alrea
 
 - One clear path for the user's situation.
 - The quote in a short table before any order.
-- A payment link or a connect link to click, never a request for a secret.
+- A payment link or the Argorant app link to click, never a request for a secret.

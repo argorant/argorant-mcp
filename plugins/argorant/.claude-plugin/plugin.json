@@ -1,8 +1,8 @@
 {
   "name": "argorant",
   "displayName": "Argorant",
-  "version": "1.1.3",
-  "description": "Argorant finds the B2B buyers that fit among 600M+ business contacts, gets their verified work emails, writes and runs cold email campaigns from your own mailboxes and works the replies, all from Claude. Contact data comes from licensed commercial datasets, public sources such as company websites, business directories and professional profiles, and our own verification, held on legitimate interests in business-to-business communication. Anyone listed can opt out through the privacy page on our website, no account needed.",
+  "version": "1.1.4",
+  "description": "Argorant finds the B2B buyers that fit among 600M+ business contacts, gets their verified work emails, writes and runs cold email campaigns from your own mailboxes and works the replies, all from Claude. Contact data is publicly available business information plus licensed business data, used as set out in our privacy policy at https://argorant.com/privacy. Anyone can ask to be removed at https://argorant.com/privacy/opt-out.",
   "author": {
     "name": "Argorant",
     "email": "support@argorant.com",
@@ -19,7 +19,7 @@
     "email-campaigns",
     "b2b"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.argorant.com",
   "supportUrl": "https://argorant.com/contact",
   "privacyPolicyUrl": "https://argorant.com/privacy",

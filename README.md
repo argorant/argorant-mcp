@@ -16,7 +16,7 @@ This repository holds the Argorant connector (a hosted remote MCP server at `htt
 - **Gets contact details.** Work emails and, where available, phone numbers for the people you pick. You only pay for emails that work, and people you already unlocked are free again. It also finds one person's email from their name and company website, or checks a list you already have.
 - **Runs your campaigns.** Writes the emails and follow-ups, adds a personal first line for each contact, and launches from your own mailboxes only when you clearly say launch.
 - **Brings replies back.** Shows interested replies first and answers or forwards them in the same email thread once you approve the text.
-- **Gets you mailboxes to send from.** Connects Google Workspace, Microsoft 365 or almost any other mailbox through Argorant's own secure form, or sets up new mailboxes on new domains after a full price quote, paid through a payment link.
+- **Gets you mailboxes to send from.** Sets up new mailboxes on new domains after a full price quote, paid through a payment link. Mailboxes you already have are connected in the Argorant app at https://app.argorant.com.
 - **Keeps you in control of spend.** Shows credits left and the price of every step before it runs.
 
 ## Connect
@@ -81,14 +81,29 @@ Update with `gemini extensions update argorant` and remove with `gemini extensio
 - You sign in with OAuth, and Argorant only acts inside your own account.
 - Searching, counting, previewing and saving lists are free and show no contact details. Contact details appear only when you choose to reveal or export them, after the price is shown.
 - Sending email, buying mailboxes, cancelling and deleting always wait for your explicit yes.
-- Claude and ChatGPT never ask for passwords or card details. Mailboxes connect through Argorant's own form, and purchases are paid on Argorant's own payment page.
+- Claude and ChatGPT never ask for card details or any other secret. Mailboxes are connected in the Argorant app at https://app.argorant.com, and purchases are paid on Argorant's own payment page.
 - Daily safety limits protect every account. They cost nothing and reset each day.
 
 Read more in the privacy policy at https://argorant.com/privacy and the terms at https://argorant.com/terms.
 
 ## Where the contact data comes from
 
-Argorant returns business contact details of people at companies, such as names, job titles, work emails and work phone numbers. This data comes from licensed commercial datasets, publicly available sources such as company websites, business directories and public professional profiles, and our own verification. We hold it on the basis of legitimate interests in business-to-business communication using professional contact details. Anyone listed can ask to be removed at https://argorant.com/privacy/opt-out or privacy@argorant.com, no account needed; removals are suppressed permanently. The full privacy policy is at https://argorant.com/privacy.
+Argorant's contact data is publicly available business information plus licensed business data. We use it for business-to-business outreach on the basis of legitimate interest, as set out in our privacy policy at https://argorant.com/privacy. Anyone can ask to be removed at https://argorant.com/privacy/opt-out.
+
+## Opting out of campaigns
+
+A reply asking to stop means no further campaign emails to that address, and the address goes on the suppression list for every campaign in that workspace. Bounced addresses and replies that mark the email as spam are suppressed the same way.
+
+## What the tools do
+
+Most tools only read: counts, previews, lists, campaigns, results, mailboxes, replies and your account. Saving a list or a draft campaign sends nothing. These are the ones that do more, and each waits for your yes or your clear request.
+
+- **Send email or data.** `argorant_launch_campaign` starts, pauses or stops sending a campaign. `argorant_send_test_email` sends one test email to you. `argorant_inbox_reply` and `argorant_inbox_forward` answer or forward a reply in the same thread. `argorant_create_webhook` and `argorant_test_webhook` send events to an address you give. `argorant_push_to_integration` sends people into a campaign in another tool you connected.
+- **Delete or remove.** `argorant_delete_campaign`, `argorant_delete_list`, `argorant_delete_webhook` and `argorant_delete_reply_status` delete. `argorant_remove_campaign_lead`, `argorant_remove_campaign_leads`, `argorant_remove_list_items`, `argorant_remove_campaign_sender` and `argorant_unblock` take things out. `argorant_cancel_inbox_bundle` cancels ordered mailboxes and `argorant_set_inbox_domain_renewal` stops a domain renewal.
+- **Change access.** `argorant_disconnect_inbox` stops using a mailbox. `argorant_set_campaign_senders` picks which mailboxes a campaign sends from. `argorant_update_inbox` and `argorant_update_inboxes` switch mailboxes on or off and change their limits.
+- **Spend credits or money.** Revealing, exporting, finding, enriching and checking emails, and adding people to a campaign, spend credits after the price is shown. `argorant_order_inboxes` returns a payment link for new mailboxes after a full quote.
+
+Mailboxes are connected in the Argorant app at https://app.argorant.com, not in the chat.
 
 ## Documentation
 

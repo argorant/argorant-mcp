@@ -30,7 +30,7 @@
         "b2b",
         "mcp"
       ],
-      "logo": "icon.png",
+      "logo": ".claude-plugin/icon.png",
       "mcpServers": ".mcp.json"
     }
   ]
